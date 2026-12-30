@@ -1,8 +1,8 @@
 class Keyshroud < Formula
   desc "Let AI coding agents use your secrets without ever seeing them"
   homepage "https://keyshroud.dev"
-  url "https://registry.npmjs.org/keyshroud/-/keyshroud-0.17.0.tgz"
-  sha256 "4d4d4fb61d9448bb600bc57bf476d7d399e049c83c01d1854a4957a7dd30f078"
+  url "https://registry.npmjs.org/keyshroud/-/keyshroud-0.17.1.tgz"
+  sha256 "cd7a71460f20c85884408dd7e63b72ffa3f666d15d1ea498d77c4683b9c20705"
   license "MIT"
 
   depends_on "node"
